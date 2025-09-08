@@ -1,0 +1,18 @@
+# system
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn.lock
+package-lock.json
+
+# envs and uploads
+.env
+backend/.env
+frontend/.env.local
+uploads/
+ecofinds_vscode_project.zip
